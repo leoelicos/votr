@@ -307,17 +307,17 @@ svg {
 .hero {
   position: relative;
   overflow: hidden;
+  isolation: isolate;
   padding-block: clamp(1.5rem, 6vw, 4.5rem) clamp(1.5rem, 5vw, 3.5rem);
 }
 .hero::before,
 .hero::after {
   content: '';
   position: absolute;
-  inset-block: -20%;
-  inline-size: 55%;
+  inset-block: 0;
+  inline-size: 60%;
   z-index: -1;
-  filter: blur(60px);
-  opacity: 0.35;
+  opacity: 0.22;
 }
 .hero::before {
   inset-inline-start: -15%;
