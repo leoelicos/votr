@@ -1,0 +1,52 @@
+/* Votr design tokens. Two corners of a ring: side A (rose) vs side B (blue).
+   Every pair is checked in tests/unit/contrast.test.ts. Keep the format
+   `--name: light-dark(#light, #dark);` so the test can read it. */
+:root {
+  color-scheme: light dark;
+
+  --paper: light-dark(#f6f5fb, #0c0b14);
+  --surface: light-dark(#ffffff, #16141f);
+  --surface-2: light-dark(#ecebf4, #201d2c);
+  --ink: light-dark(#15131f, #f1effa);
+  --muted: light-dark(#4f4c5e, #b3afc4);
+  --line: light-dark(#d9d7e4, #2c2939);
+  --line-strong: light-dark(#767389, #77738b);
+
+  --side-a: light-dark(#b4234a, #ff7a93);
+  --side-b: light-dark(#1d56c9, #73a9ff);
+  --side-a-soft: light-dark(#fbe3e9, #3a1520);
+  --side-b-soft: light-dark(#e1eafb, #14233f);
+  --on-side: light-dark(#ffffff, #0c0b14);
+
+  --brand: light-dark(#4b23b8, #b9a2ff);
+  --on-brand: light-dark(#ffffff, #0c0b14);
+  --focus: light-dark(#4b23b8, #ffd23f);
+  --live: light-dark(#0f7a3d, #4ade80);
+  --danger: light-dark(#b42318, #ff8a7a);
+
+  --font-sans:
+    'Space Grotesk Variable', 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+
+  --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.9rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem);
+  --step-2: clamp(1.45rem, 1.25rem + 1vw, 2rem);
+  --step-3: clamp(1.8rem, 1.4rem + 2.2vw, 3.2rem);
+  --step-4: clamp(2.3rem, 1.4rem + 5vw, 5.4rem);
+
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --maxw: 72rem;
+  --radius-s: 8px;
+  --radius-m: 14px;
+  --radius-l: 24px;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 8px 24px -12px rgb(20 10 60 / 0.25);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}

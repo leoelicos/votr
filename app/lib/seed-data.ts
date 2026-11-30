@@ -1,0 +1,56 @@
+/**
+ * The original 2022 Tech Matchup catalogue (first 11), plus the tools people
+ * actually argue about now. Categories drive the grouped <select> on /new.
+ */
+export const seedTechs: readonly { name: string; category: string }[] = [
+  { name: 'JavaScript', category: 'Languages' },
+  { name: 'HTML', category: 'Languages' },
+  { name: 'CSS', category: 'Languages' },
+  { name: 'Node.js', category: 'Runtimes' },
+  { name: 'Express.js', category: 'Back end' },
+  { name: 'MySQL', category: 'Databases' },
+  { name: 'MongoDB', category: 'Databases' },
+  { name: 'React', category: 'Front end' },
+  { name: 'GraphQL', category: 'APIs' },
+  { name: 'Sequelize', category: 'ORMs' },
+  { name: 'Handlebars.js', category: 'Front end' },
+  { name: 'TypeScript', category: 'Languages' },
+  { name: 'Python', category: 'Languages' },
+  { name: 'Go', category: 'Languages' },
+  { name: 'Rust', category: 'Languages' },
+  { name: 'Bun', category: 'Runtimes' },
+  { name: 'Deno', category: 'Runtimes' },
+  { name: 'Vue', category: 'Front end' },
+  { name: 'Svelte', category: 'Front end' },
+  { name: 'Angular', category: 'Front end' },
+  { name: 'SolidJS', category: 'Front end' },
+  { name: 'Next.js', category: 'Frameworks' },
+  { name: 'React Router', category: 'Frameworks' },
+  { name: 'Astro', category: 'Frameworks' },
+  { name: 'PostgreSQL', category: 'Databases' },
+  { name: 'SQLite', category: 'Databases' },
+  { name: 'REST', category: 'APIs' },
+  { name: 'tRPC', category: 'APIs' },
+  { name: 'Prisma', category: 'ORMs' },
+  { name: 'Drizzle', category: 'ORMs' },
+  { name: 'Tailwind CSS', category: 'Styling' },
+  { name: 'Vanilla CSS', category: 'Styling' },
+  { name: 'Vite', category: 'Tooling' },
+  { name: 'webpack', category: 'Tooling' },
+  { name: 'Tabs', category: 'Holy wars' },
+  { name: 'Spaces', category: 'Holy wars' },
+];
+
+/** Starter matchups so the home page is never empty: [tech1, tech2, votes1, votes2]. */
+export const seedMatchups: readonly [string, string, number, number][] = [
+  ['JavaScript', 'TypeScript', 38, 71],
+  ['React', 'Vue', 64, 41],
+  ['MySQL', 'MongoDB', 27, 25],
+  ['REST', 'GraphQL', 46, 33],
+  ['Tabs', 'Spaces', 52, 49],
+  ['Vite', 'webpack', 88, 12],
+  ['Tailwind CSS', 'Vanilla CSS', 40, 44],
+  ['Bun', 'Deno', 19, 15],
+  ['Prisma', 'Drizzle', 23, 31],
+  ['Express.js', 'Handlebars.js', 9, 3],
+];
