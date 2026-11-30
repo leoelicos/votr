@@ -1,1 +1,19 @@
-node_modules
+.DS_Store
+.env
+!.env.example
+/node_modules/
+
+# React Router
+/.react-router/
+/build/
+
+# Local data + test output
+/.data/
+/test-results/
+/playwright-report/
+/lighthouse/
+*.tsbuildinfo
+# Vercel
+.vercel
+.env*
+!.env.example
