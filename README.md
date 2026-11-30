@@ -2,7 +2,7 @@
 
 **Settle tech debates, one vote at a time.** Pit two technologies against each other, pick a side, and watch the results move live.
 
-**Live:** https://votr-leoelicos.vercel.app
+**Live:** https://votr-sage.vercel.app
 
 ![Votr matchup page at 1280px](docs/screenshots/matchup-1280.png)
 
@@ -74,7 +74,7 @@ All JSON, no auth.
 
 ## Deploy
 
-The `votr` Vercel project (team `leoelicos-projects`) is connected to this repo: `main` deploys to production, every PR gets a preview. Vercel detects React Router automatically; `vercel.json` pins functions to Sydney (`syd1`), next to the free Neon project `votr` (AWS `ap-southeast-2`).
+The `votr` Vercel project (team `leoelicos-projects`) is connected to this repo: `main` deploys to production at [votr-sage.vercel.app](https://votr-sage.vercel.app), every PR gets a preview. Vercel detects React Router automatically; `vercel.json` pins functions to Sydney (`syd1`), next to the free Neon project `votr` (AWS `ap-southeast-2`).
 
 | Environment | `DATABASE_URL`                      |
 | ----------- | ----------------------------------- |
